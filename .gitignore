@@ -1,28 +1,28 @@
-# Ignore Terraform state files
+# Terraform state and crash files
 *.tfstate
 *.tfstate.*
 crash.log
-override.tf
-override.tf.json
-*_override.tf
-*_override.tf.json
+crash.*.log
 
-# Ignore Terraform working directories
+# Terraform working dirs
 .terraform/
 .terraform.lock.hcl
 
-# Ignore local environment files
-.env
+# Sensitive variable files
+*.tfvars
+*.tfvars.json
+
+# Keys and secrets
 *.pem
 *.key
 
-# Ignore OS/system files
+# OS/system files
 .DS_Store
 Thumbs.db
 
-# Ignore log files
+# Logs
 *.log
 
-# Ignore editor/IDE settings
+# IDE/editor settings
 .vscode/
 .idea/
